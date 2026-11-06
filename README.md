@@ -5,11 +5,11 @@
 <h1 align="center">ARMD-Predict: Multi-Site AI to Predict Antibiotic Resistance before Culture Results</h1>
 
 <p align="center">
-  <a href="https://healthrex.github.io/ARMD-Predict/"><img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white&color=082A5E" alt="Website"></a>
-  <a href="https://armd-predict.stanford.edu"><img src="https://img.shields.io/badge/Web%20app-000000?style=for-the-badge&logo=googlechrome&logoColor=white&color=0E7F81" alt="Web app"></a>
-  <a href="#data"><img src="https://img.shields.io/badge/Data-000000?style=for-the-badge&logo=openaccess&logoColor=white&color=7457E8" alt="Data"></a>
+  <a href="https://healthrex.github.io/ARMD-Predict/"><img src="assets/badges/website.svg" alt="Website"></a>
+  <a href="https://armd-predict.stanford.edu"><img src="assets/badges/web-app.svg" alt="Web app"></a>
+  <a href="#data"><img src="assets/badges/data.svg" alt="Data"></a>
   <!-- TODO: confirm the license before release -->
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-000000?style=for-the-badge&color=4B5563" alt="License: Apache-2.0"></a>
+  <a href="LICENSE"><img src="assets/badges/license.svg" alt="License: Apache-2.0"></a>
 </p>
 
 ---
